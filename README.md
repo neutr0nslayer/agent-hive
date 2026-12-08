@@ -5,7 +5,7 @@
 # agent-hive
 
 **Self-Hosted, Multi-Model Hierarchical AI Agent Orchestration Platform & Studio**
->>>>>>> 46045db (docs: add structured docs/ hub, overhaul README, and sync config.toml.example)
+
 
 *Orchestrate specialized worker agents across DeepSeek, OpenAI, Ollama, and vLLM — with real-time SSE thinking traces, a self-extending Dynamic Tool Forge, multi-user RBAC & token quotas, a persistent Task Scheduler, and optional modular channels.*
 
