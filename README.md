@@ -2,7 +2,6 @@
 
 A lightweight multi-model orchestrator agent that creates worker (child) agents and assigns them tasks on request.
 Mix and match models freely — for example, run **DeepSeek V4** (`deepseek-chat`) as your orchestrator and **DeepSeek R1** (`deepseek-reasoner`) for your child agents (or vice-versa, or mix with local Ollama models).
-Pure Python 3.11+ standard library — zero `pip` dependencies.
 
 ```
 you ──► orchestrator (e.g. DeepSeek V4 / deepseek-chat)
