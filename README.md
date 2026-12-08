@@ -1,9 +1,3 @@
-<<<<<<< HEAD
-# 🐝 Agent-Hive
-
-A lightweight multi-model orchestrator agent that creates worker (child) agents and assigns them tasks on request.
-Mix and match models freely — for example, run **DeepSeek V4** (`deepseek-chat`) as your orchestrator and **DeepSeek R1** (`deepseek-reasoner`) for your child agents (or vice-versa, or mix with local Ollama models).
-=======
 <div align="center">
 
 <img src="hive/favicon.svg" alt="agent-hive logo" width="68" height="68" />
